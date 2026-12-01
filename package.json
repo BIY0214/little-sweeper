@@ -1,0 +1,11 @@
+{
+  "name": "little-sweeper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "第一视角扫地机器人交互模拟器",
+  "scripts": {
+    "test": "node scripts/check-assets.cjs && node tests/run.cjs",
+    "check": "node scripts/check-assets.cjs"
+  },
+  "engines": {"node": ">=18"}
+}
